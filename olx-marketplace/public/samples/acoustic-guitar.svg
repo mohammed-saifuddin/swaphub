@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1b262c"/>
+      <stop offset="100%" stop-color="#0f4c75"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d9822b"/>
+      <stop offset="100%" stop-color="#8c4303"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <g transform="translate(400, 310) rotate(-28)">
+    <!-- Guitar body -->
+    <ellipse cx="0" cy="60" rx="115" ry="125" fill="url(#wood)" stroke="#4a2100" stroke-width="6"/>
+    <ellipse cx="0" cy="-40" rx="82" ry="90" fill="url(#wood)" stroke="#4a2100" stroke-width="6"/>
+    <circle cx="0" cy="-15" r="36" fill="#241002" stroke="#f0c987" stroke-width="4"/>
+    <rect x="-42" y="75" width="84" height="22" rx="6" fill="#2e1503"/>
+    <!-- Neck -->
+    <rect x="-18" y="-275" width="36" height="190" fill="#3a1c08"/>
+    <rect x="-26" y="-335" width="52" height="65" rx="8" fill="#261104"/>
+    <!-- Strings -->
+    <line x1="-10" y1="-275" x2="-10" y2="75" stroke="#f5e6ca" stroke-width="1.5"/>
+    <line x1="0" y1="-275" x2="0" y2="75" stroke="#f5e6ca" stroke-width="1.5"/>
+    <line x1="10" y1="-275" x2="10" y2="75" stroke="#f5e6ca" stroke-width="1.5"/>
+  </g>
+  <text x="40" y="555" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#e0f2f1">Yamaha F310 Acoustic Guitar + Padded Gig Bag</text>
+</svg>

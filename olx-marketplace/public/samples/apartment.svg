@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a8dadc"/>
+      <stop offset="100%" stop-color="#f1faee"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sky)"/>
+  <rect x="0" y="455" width="800" height="145" fill="#cad2c5"/>
+  <!-- Building -->
+  <rect x="170" y="130" width="460" height="330" rx="10" fill="#ffffff" stroke="#84a98c" stroke-width="4"/>
+  <rect x="150" y="110" width="500" height="28" rx="6" fill="#002f34"/>
+  <!-- Windows & Balcony -->
+  <rect x="210" y="175" width="110" height="90" rx="6" fill="#457b9d"/>
+  <rect x="345" y="175" width="110" height="90" rx="6" fill="#457b9d"/>
+  <rect x="480" y="175" width="110" height="90" rx="6" fill="#457b9d"/>
+  <rect x="210" y="305" width="160" height="110" rx="6" fill="#457b9d"/>
+  <rect x="200" y="365" width="180" height="50" fill="none" stroke="#002f34" stroke-width="4"/>
+  <rect x="450" y="315" width="110" height="145" rx="6" fill="#2f3e46"/>
+  <text x="40" y="555" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#002f34">2 BHK Furnished Apartment • Balcony &amp; Covered Parking</text>
+</svg>

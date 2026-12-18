@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#edf2f4"/>
+      <stop offset="100%" stop-color="#d9e4ec"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <!-- Watch band -->
+  <rect x="345" y="75" width="110" height="450" rx="22" fill="#2b2d42"/>
+  <!-- Watch case -->
+  <rect x="305" y="185" width="190" height="230" rx="44" fill="#8d99ae" stroke="#5c677d" stroke-width="6"/>
+  <rect x="320" y="200" width="160" height="200" rx="34" fill="#0d1b2a"/>
+  <!-- Watch dial -->
+  <circle cx="400" cy="300" r="62" fill="none" stroke="#23e5db" stroke-width="8" stroke-dasharray="290 100"/>
+  <text x="400" y="294" text-anchor="middle" font-family="system-ui, sans-serif" font-size="34" font-weight="800" fill="#ffffff">10:09</text>
+  <text x="400" y="324" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#23e5db">98% BATTERY</text>
+  <!-- Crown -->
+  <rect x="495" y="255" width="14" height="36" rx="5" fill="#e07a5f"/>
+  <text x="40" y="555" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#1d3557">Apple Watch Ultra 2 Titanium • Alpine Loop</text>
+</svg>

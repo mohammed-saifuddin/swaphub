@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f3efe8"/>
+      <stop offset="100%" stop-color="#e3dccf"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect x="0" y="450" width="800" height="150" fill="#d5cbb8"/>
+  <!-- Modern L-shape fabric sofa -->
+  <rect x="130" y="250" width="540" height="130" rx="22" fill="#2f5d62"/>
+  <rect x="150" y="220" width="230" height="95" rx="16" fill="#3a7178"/>
+  <rect x="395" y="220" width="255" height="95" rx="16" fill="#3a7178"/>
+  <rect x="115" y="295" width="50" height="130" rx="14" fill="#254b4f"/>
+  <rect x="635" y="295" width="50" height="130" rx="14" fill="#254b4f"/>
+  <rect x="165" y="340" width="470" height="75" rx="12" fill="#468189"/>
+  <!-- Cushions -->
+  <rect x="180" y="280" width="80" height="70" rx="12" transform="rotate(-7 220 315)" fill="#ffce32"/>
+  <rect x="530" y="280" width="80" height="70" rx="12" transform="rotate(8 570 315)" fill="#e8985e"/>
+  <!-- Wooden legs -->
+  <rect x="155" y="415" width="16" height="45" rx="4" fill="#6d4c3d"/>
+  <rect x="629" y="415" width="16" height="45" rx="4" fill="#6d4c3d"/>
+  <circle cx="670" cy="140" r="46" fill="#fffdf8" opacity="0.7"/>
+  <text x="40" y="555" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#254b4f">3-Seater Velvet Teal Sofa • Solid Teak Frame</text>
+</svg>
