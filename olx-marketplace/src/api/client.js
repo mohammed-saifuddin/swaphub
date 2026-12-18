@@ -44,6 +44,16 @@ async function apiRequest(path, options = {}) {
     headers,
   });
 
+  const contentType = res.headers.get('content-type') || '';
+  if (!contentType.includes('application/json')) {
+    if (!API_BASE && typeof window !== 'undefined' && window.location.hostname !== 'localhost') {
+      throw new Error(
+        'Backend URL (VITE_API_URL) is not configured in Vercel Environment Variables. Set VITE_API_URL and redeploy.'
+      );
+    }
+    throw new Error(`Unexpected response from server (${res.status}).`);
+  }
+
   const data = await res.json().catch(() => ({}));
   if (!res.ok) {
     throw new Error(data.error || `Request failed (${res.status})`);

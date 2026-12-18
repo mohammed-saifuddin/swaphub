@@ -89,7 +89,7 @@ export default function App() {
     setIsLoading(true);
     setLoadError('');
     try {
-      const { listings: rows } = await fetchListings({
+      const data = await fetchListings({
         q: searchQuery,
         category: selectedCategory,
         location: selectedLocation,
@@ -98,6 +98,7 @@ export default function App() {
         favoritesOnly: showFavoritesOnly,
         myAdsOnly: showMyAdsOnly,
       });
+      const rows = Array.isArray(data?.listings) ? data.listings : [];
 
       // Apply any already-synthesized sample walkthrough video URLs immediately
       const patched = rows.map((item) => ({
