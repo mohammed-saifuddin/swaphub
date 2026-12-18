@@ -28,12 +28,46 @@ if (!isCloudinaryEnabled) {
   app.use('/uploads', express.static(UPLOADS_ROOT));
 }
 
+let dbInitPromise = null;
+
+function ensureDbReady() {
+  if (!dbInitPromise) {
+    dbInitPromise = (async () => {
+      await initDatabase();
+      await seedDatabaseIfEmpty();
+    })().catch((err) => {
+      dbInitPromise = null;
+      throw err;
+    });
+  }
+  return dbInitPromise;
+}
+
+app.get('/', (_req, res) => {
+  res.json({
+    ok: true,
+    service: 'SwapHub OLX Backend',
+    health: '/api/health',
+    listings: '/api/listings',
+  });
+});
+
 app.get('/api/health', (_req, res) => {
   res.json({
     ok: true,
     service: 'olx-backend',
     storage: isCloudinaryEnabled ? 'cloudinary' : 'local-disk',
   });
+});
+
+app.use('/api', async (req, _res, next) => {
+  if (req.path === '/health') return next();
+  try {
+    await ensureDbReady();
+    return next();
+  } catch (err) {
+    return next(err);
+  }
 });
 
 app.use('/api/auth', authRoutes);
@@ -53,15 +87,9 @@ app.use((err, _req, res, _next) => {
   });
 });
 
-async function start() {
-  await initDatabase();
-  await seedDatabaseIfEmpty();
-  app.listen(PORT, () => {
-    console.log(`SwapHub backend listening on port ${PORT}`);
+app.listen(PORT, '0.0.0.0', () => {
+  console.log(`SwapHub backend listening on port ${PORT}`);
+  ensureDbReady().catch((err) => {
+    console.error('Database initialization error:', err.message);
   });
-}
-
-start().catch((err) => {
-  console.error('Failed to start backend:', err);
-  process.exit(1);
 });

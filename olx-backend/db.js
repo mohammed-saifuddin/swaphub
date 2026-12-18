@@ -16,6 +16,13 @@ const isLocalDb =
 export const pool = new Pool({
   connectionString,
   ssl: connectionString && !isLocalDb ? { rejectUnauthorized: false } : false,
+  max: 10,
+  idleTimeoutMillis: 20000,
+  connectionTimeoutMillis: 15000,
+});
+
+pool.on('error', (err) => {
+  console.error('Unexpected Postgres pool error (idle client):', err.message);
 });
 
 export async function query(text, params = []) {
